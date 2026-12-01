@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaking Games: Holiday Game Plan</title>
+
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: #f8f5ef; color: #1a1610; }
+  .kpi-card { background: white; border: 1px solid #e8e0d2; border-radius: 10px;
+              padding: 1.5rem; }
+  .kpi-value { font-size: 2.25rem; font-weight: 700; color: #c97b2a; }
+  .kpi-label { font-size: 0.85rem; color: #6b6258; text-transform: uppercase;
+               letter-spacing: 0.05em; margin-top: 0.25rem; }
+  .chart-card { background: white; border: 1px solid #e8e0d2; border-radius: 10px;
+                padding: 1.5rem; }
+  /* Fixed-height box so Chart.js has a stable container to fill.
+     Without it, responsive charts resize their parent, which resizes the
+     chart again, and the page grows forever. */
+  .chart-box { position: relative; height: 320px; }
+  table.leaderboard { width: 100%; border-collapse: collapse; }
+  table.leaderboard th { text-align: left; padding: 0.75rem; background: #f0ebe0;
+                         font-size: 0.85rem; text-transform: uppercase;
+                         letter-spacing: 0.05em; color: #6b6258; }
+  table.leaderboard td { padding: 0.75rem; border-top: 1px solid #f0ebe0; }
+  .findings { background: #fef8ec; border-left: 4px solid #c97b2a; padding: 1.5rem;
+              border-radius: 0 8px 8px 0; }
+</style>
+</head>
+<body class="px-6 py-10 max-w-7xl mx-auto">
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="mb-10">
+  <h1 class="text-4xl font-bold">Breaking Games: Holiday Game Plan</h1>
+  <p class="text-gray-600 mt-2">
+    Prepared by: <strong>Neha Shinge</strong>
+    &nbsp;|&nbsp;
+    Date: <strong>November 19, 2026</strong>
+    &nbsp;|&nbsp;
+    Data current as of: <strong>August 31, 2026</strong>
+  </p>
+</header>
+
+<!-- ============================================================
+     KPI CARDS: Five numbers the team needs to see
+     ============================================================ -->
+<section class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-10">
+
+  <div class="kpi-card">
+    <!-- KPI 1: Total Revenue -->
+    <div class="kpi-value">$159,612</div>
+    <div class="kpi-label">Total Revenue</div>
+  </div>
+
+  <div class="kpi-card">
+    <!-- KPI 2: Meta Ad Spend -->
+    <div class="kpi-value">$98,543</div>
+    <div class="kpi-label">Meta Ad Spend</div>
+  </div>
+
+  <div class="kpi-card">
+    <!-- KPI 3: Custom Swap KPI (Meta Cost per Checkout Session) -->
+    <div class="kpi-value">$178.20</div>
+    <div class="kpi-label">Meta Cost / Checkout ★</div>
+  </div>
+
+  <div class="kpi-card">
+    <!-- KPI 4: Adjusted Cart Abandonment Rate -->
+    <div class="kpi-value">26.4%</div>
+    <div class="kpi-label">Cart Abandonment (Adjusted)</div>
+  </div>
+
+  <div class="kpi-card">
+    <!-- KPI 5: Top Product Share of Revenue -->
+    <div class="kpi-value">17.7%</div>
+    <div class="kpi-label">Top Product Share of Revenue</div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     PRODUCT LEADERBOARD
+     ============================================================ -->
+<section class="bg-white rounded-lg border border-gray-200 p-6 mb-10">
+  <h2 class="text-xl font-bold mb-4">Top 10 Products by Revenue</h2>
+  <table class="leaderboard">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Product</th>
+        <th>Revenue</th>
+        <th>Units</th>
+        <th>AOV</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Dwellings of Eldervale - LEGENDARY Upgrade Kit</td><td>$28,190.64</td><td>396</td><td>$71.19</td></tr>
+      <tr><td>2</td><td>Dwellings of Eldervale 2nd Edition: Standard</td><td>$24,342.13</td><td>237</td><td>$102.71</td></tr>
+      <tr><td>3</td><td>We're Doomed!</td><td>$13,371.28</td><td>370</td><td>$36.14</td></tr>
+      <tr><td>4</td><td>Dwellings of Eldervale - Wooden Upgrade Treasure and Trove Tokens</td><td>$5,997.50</td><td>296</td><td>$20.26</td></tr>
+      <tr><td>5</td><td>Expancity | Family Strategy City Building Game | 2-4 Players</td><td>$5,983.09</td><td>104</td><td>$57.53</td></tr>
+      <tr><td>6</td><td>Dwellings of Eldervale - DELUXE Upgrade Kit</td><td>$5,529.72</td><td>98</td><td>$56.43</td></tr>
+      <tr><td>7</td><td>MIXTAPE</td><td>$5,284.12</td><td>254</td><td>$20.80</td></tr>
+      <tr><td>8</td><td>Klask (First Edition)</td><td>$4,939.05</td><td>95</td><td>$51.99</td></tr>
+      <tr><td>9</td><td>Dwellings of Eldervale - Minotaur Mercenary Mini Expansion</td><td>$3,274.07</td><td>323</td><td>$10.14</td></tr>
+      <tr><td>10</td><td>Dwellings of Eldervale - Shapeshifter Mercenary Mini Expansion</td><td>$3,139.39</td><td>310</td><td>$10.13</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================
+     CHARTS: Two side-by-side
+     ============================================================ -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-10">
+
+  <div class="chart-card">
+    <h2 class="text-xl font-bold mb-4">Revenue Distribution (Top 5 vs Rest)</h2>
+    <div class="chart-box"><canvas id="revenueDistChart"></canvas></div>
+  </div>
+
+  <div class="chart-card">
+    <h2 class="text-xl font-bold mb-4">Traffic by Channel</h2>
+    <div class="chart-box"><canvas id="channelChart"></canvas></div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     KEY FINDINGS: narrative
+     ============================================================ -->
+<section class="findings mb-10">
+  <h2 class="text-xl font-bold mb-3">Key Findings</h2>
+  <p class="mb-2">
+    The Dwellings of Eldervale line dominates store revenue—its LEGENDARY Upgrade Kit alone drives 17.7% of total sales ($28,190.64), and the top 5 products generate nearly half (48.8%) of all revenue ($159,612.11).
+  </p>
+  <p class="mb-2">
+    Meta Paid Social consumed $98,542.56 in ad spend for 553 checkout sessions ($178.20 per checkout), making paid social far costlier per checkout than organic search and direct traffic.
+  </p>
+  <p>
+    Removing 35 automated bot/bulk carts and aligning to the August 2026 order window lowers cart abandonment from the 92.3% headline artifact down to 26.4%, while shipping fees above 30% of subtotal drive 39.6% of drop-offs.
+  </p>
+</section>
+
+<!-- ============================================================
+     RECOMMENDATIONS
+     ============================================================ -->
+<section class="bg-white rounded-lg border border-gray-200 p-6 mb-10">
+  <h2 class="text-xl font-bold mb-4">Recommendations</h2>
+  <ol class="list-decimal pl-6 space-y-2">
+    <li>Weight Q4 print runs and inventory reorders heavily toward Dwellings of Eldervale flagships and top-10 sellers while pausing reorders on the 17 catalog SKUs earning under $100.</li>
+    <li>Pause high-CPA, low-converting Meta ad sets and reallocate Q4 marketing budget toward higher-converting organic search, community partnerships, and owned email channels.</li>
+    <li>Skip costly Q4 checkout flow redesigns and instead test a targeted free-shipping threshold or multi-game bundle offer to reduce shipping sticker shock on smaller baskets.</li>
+  </ol>
+</section>
+
+<footer class="text-center text-sm text-gray-500 pt-6 border-t border-gray-200">
+  Built with the Breaking Games SQL &amp; Database Architecture Externship.
+</footer>
+
+<!-- ============================================================
+     CHART.JS DATA
+     ============================================================ -->
+<script>
+
+// Revenue distribution chart (pie/doughnut)
+new Chart(document.getElementById('revenueDistChart'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Top 5 Products ($77,885)', 'Rest of Catalog ($81,727)'],
+    datasets: [{
+      data: [77885, 81727],
+      backgroundColor: ['#c97b2a', '#d4c9b8'],
+    }]
+  },
+  options: {
+    plugins: { legend: { position: 'bottom' } },
+    responsive: true,
+    maintainAspectRatio: false,
+  }
+});
+
+// Channel chart (bar)
+new Chart(document.getElementById('channelChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Direct & Unattributed', 'Meta Paid Social', 'Organic Search & AI', 'Community, Content & Events', 'Owned (Email & Brand Sites)', 'Noise & Internal'],
+    datasets: [{
+      label: 'Pageviews',
+      data: [327754, 250603, 219832, 8297, 7451, 5453],
+      backgroundColor: '#2a8a6a',
+    }]
+  },
+  options: {
+    plugins: { legend: { display: false } },
+    scales: { y: { beginAtZero: true } },
+    responsive: true,
+    maintainAspectRatio: false,
+  }
+});
+
+</script>
+
+</body>
+</html>
