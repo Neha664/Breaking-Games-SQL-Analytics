@@ -2,3 +2,7 @@
 *.db
 *.csv
 *.sqbpro
+
+*.msi
+NOTES.doc
+README (1).md
